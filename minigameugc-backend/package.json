@@ -1,0 +1,26 @@
+{
+  "name": "minigameugc-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MINIGAME UGC - International TikTok Mini Games Monetization Backend",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "tsc --noEmit",
+    "deploy": "vercel --prod"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/node": "^22.0.0",
+    "@vercel/node": "^2.3.0",
+    "typescript": "^5.8.0",
+    "vercel": "^68.0.0"
+  }
+}
